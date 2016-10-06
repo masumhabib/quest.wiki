@@ -8,24 +8,24 @@ How to setup Netbeans for Remote Debugging
 coming soon...
 
 
-Setting up working environment for QMICAD
+Setting up working environment for QUEST
 ------------------------------------------------------------
-Download QMICAD and untar it in `~/usr/src/`
-As you have already installed [Boost Lib](https://bitbucket.org/masumhabib/qmicad/wiki/How%20to%20Install%20Boost) and [Armadillo](https://bitbucket.org/masumhabib/qmicad/wiki/How%20to%20Install%20Boost) using our pages, now you have install the build QMICAD.
+Download QUEST and untar it in `~/usr/src/`
+As you have already installed [Boost Lib](https://github.com/masumhabib/quest/wiki/How%20to%20Install%20Boost) and [Armadillo](https://github.com/masumhabib/quest/wiki/How%20to%20Install%20Boost) using our pages, now you have install the build QUEST.
 
 ```
 #!bash
-cd ~/usr/src/qmicad
+cd ~/usr/src/quest
 ./configure
 ./configure build
 ```
 
-As per our working tradition, we will always install the stable versions of QMICAD.
+As per our working tradition, we will always install the stable versions of QUEST.
 ```
 #!bash
 ./configure install ~/
 ```
-It will install the QMICAD at `~/usr/local/qmicad-x.yz.n`. 
+It will install the QUEST at `~/usr/local/quest-x.yz.n`. 
 To change installation directory, change `~/` to `/your/install/path`.
 
 Now if you want to work in different directory. Just make a directory in suitable place.
@@ -35,10 +35,10 @@ cd ~
 mkdir TestRun
 cd TestRun
 ```
-Now create a shortcut of the installed QMICAD in this directory.
+Now create a shortcut of the installed QUEST in this directory.
 ```
 #!bash
-ln -s ~/usr/local/qmicad-x.yz.n/qmicad .
+ln -s ~/usr/local/quest-x.yz.n/quest .
 ```
 
 Now you are ready to go. 
@@ -46,13 +46,13 @@ Now you are ready to go.
 Simulating the First Program
 ----------------------------------------
 
-We have some test programs for you. Its in the directory `~/usr/src/qmicad/test/`.
-You have to copy the python script to your directory or you can just use it from there (which will change the ~/usr/src/qmicad/) which we do not prefer.
+We have some test programs for you. Its in the directory `~/usr/src/quest/test/`.
+You have to copy the python script to your directory or you can just use it from there (which will change the ~/usr/src/quest/) which we do not prefer.
 For copying the python script to your directory (`~/TestRun`) which we have already created...
 ```
 #!bash
 cd ~/TestRun
-cp  ~/usr/src/qmicad/test/test_dirac_transport.py .
+cp  ~/usr/src/quest/test/test_dirac_transport.py .
 ```
 
 Now change according to your need and run the script.

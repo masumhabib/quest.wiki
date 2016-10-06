@@ -1,11 +1,11 @@
-Here we will explain how to run a simple script using QMICAD library for Graphene or TI.
+Here we will explain how to run a simple script using QUEST library for Graphene or TI.
 
 Running Example Scripts
 ------------
-* After building the code, one can find the necessary output files in `./obj/qmicad-x.yy.z/` directory.
-* Sample scripts are automatically copied to `./obj/qmicad-x.yy.z/test/`directory.
-* `$ cd ./obj/qmicad-x.yy.z/tests/`
-* Make sure you already have the static link to qmicad library folder `./obj/qmicad-x.yy.z/qmicad` in your `./obj/qmicad-x.yy.z/tests` directory. Otherwise, make one, `$ ln -s ../qmicad/ qmicad`
+* After building the code, one can find the necessary output files in `./Debug/quest-x.yy.z/` directory.
+* Sample scripts are automatically copied to `./obj/quest-x.yy.z/test/`directory.
+* `$ cd ./Debug/quest-x.yy.z/tests/`
+* Make sure you already have the static link to quest library folder `./Debug/quest-x.yy.z/quest` in your `./Debug/quest-x.yy.z/tests` directory. Otherwise, make one, `$ ln -s ../quest/ quest`
 * Then run any sample script provided, for example - `./test_dirac_transport.py`
 
 Example Scripts
